@@ -1,16 +1,31 @@
-## Hi there 👋
+# Aditya Raj Singh
 
-<!--
-**adityarajsingh10/adityarajsingh10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst focused on building strong fundamentals and solving real-world problems through data.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Currently Learning
+
+- Advanced Excel (Data Cleaning, Power Query)
+- Statistics for Data Analysis
+- SQL (upcoming)
+
+---
+
+## 🧠 Approach
+
+I focus on learning by doing. Every concept I study is turned into a practical project to build real skills.
+
+---
+
+## 🚀 Upcoming Projects
+
+- Excel Sales Dashboard
+- Data Cleaning Project
+- SQL Case Study
+
+---
+
+## 🎯 Goal
+
+To become a job-ready Data Analyst with a strong portfolio of practical projects.
